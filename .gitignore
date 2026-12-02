@@ -1,0 +1,18 @@
+#Raw & intermediate sequencing files
+*.fastq
+*.fastq.gz
+*.fq.gz
+*.bam
+*.sam
+*.sra
+
+#Reference genomics, transcriptomes, & aligner indexes
+data/ref/
+*salmon_index*/
+
+# Raw noisy logs & local caches
+logs/*.raw
+logs/*.log
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
